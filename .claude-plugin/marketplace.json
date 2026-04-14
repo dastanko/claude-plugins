@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "dastanko-plugins",
+  "description": "Dastan's personal Claude Code plugins.",
+  "owner": {
+    "name": "Dastan Kozhomuratov",
+    "email": "dastan.kozhomuratov@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "telegram",
+      "description": "Telegram bridge with auto Whisper voice transcription, access control, photo/file inbox.",
+      "category": "productivity",
+      "source": "./plugins/telegram"
+    }
+  ]
+}

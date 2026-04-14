@@ -1,0 +1,14 @@
+Telegram channel plugin for Claude Code
+
+This plugin is a fork of the Telegram channel plugin from
+anthropics/claude-plugins-public, originally licensed under
+Apache License 2.0. The upstream LICENSE file is preserved
+alongside this NOTICE.
+
+Modifications by Dastan Kozhomuratov (2026):
+  - Added OpenAI Whisper voice transcription in
+    bot.on('message:voice') so voice messages arrive in Claude
+    as text prefixed with "🎤" instead of opaque audio attachments.
+  - Re-packaged under the dastanko/claude-plugins marketplace.
+
+This product is not affiliated with or endorsed by Anthropic.

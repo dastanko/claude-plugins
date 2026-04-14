@@ -1,0 +1,6 @@
+{
+  "name": "telegram",
+  "description": "Telegram channel for Claude Code with auto Whisper voice transcription. Forked from anthropics/claude-plugins-public.",
+  "version": "1.0.0",
+  "keywords": ["telegram", "messaging", "channel", "mcp", "whisper", "voice"]
+}
